@@ -7,7 +7,7 @@
 
 I design products and write the code that ships them, until the small things feel right.
 
-**[Tinyprops](https://tinyprops.dev)** is my newest: 138 animated 3D icons that react to your app. It’s free, and [the code is open](https://github.com/chandumakes/tinyprops).
+**[Tinyprops](https://tinyprops.dev)** is my newest: animated 3D icons that react to your app. It’s free, and [the code is open](https://github.com/chandumakes/tinyprops).
 
 <p align="center"><a href="https://tinyprops.dev"><img src="tinyprops.webp" alt="Five props: a tomato timer, star, rocket, robot and ghost" width="620"></a></p>
 
