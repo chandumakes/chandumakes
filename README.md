@@ -7,8 +7,12 @@
 
 I design products and write the code that ships them, until the small things feel right.
 
-- **[Patang](https://chandumakes.com/patang/)**: a private money manager on Google Play. No account, everything stays on your phone.
-- **[SEOPlane](https://seoplane.com)**: an affordable SEO tool for freelancers and small agencies. Co-founder, launching soon.
-- **[Shift](https://chandumakes.com/experience/shift/)**: my day job, designing and building for a logistics company.
+**[Tinyprops](https://tinyprops.dev)** is my newest: 138 animated 3D icons that react to your app. It’s free, and [the code is open](https://github.com/chandumakes/tinyprops).
 
-Most of my code is in private repos, so the best place to see it is **[chandumakes.com](https://chandumakes.com)**. Or say hello: hello@chandumakes.com
+<p align="center"><a href="https://tinyprops.dev"><img src="tinyprops.webp" alt="Five props: a tomato timer, star, rocket, robot and ghost" width="620"></a></p>
+
+- **[Patang](https://chandumakes.com/patang/)**: a private money manager on Google Play. No account, everything stays on your phone.
+- **[Shift](https://chandumakes.com/experience/shift/)**: my day job, designing and building for a logistics company.
+- **[SEOPlane](https://seoplane.com)**: an affordable SEO tool I’m co-founding. Launching soon.
+
+There’s more at **[chandumakes.com](https://chandumakes.com)**. Or say hello: hello@chandumakes.com
