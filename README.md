@@ -1,8 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="ridge-dark.svg">
-  <img src="ridge-light.svg" alt="" width="100%">
-</picture>
-
 ### Hi, I’m Chandra Sekhar
 
 I design products and write the code that ships them, until the small things feel right.
